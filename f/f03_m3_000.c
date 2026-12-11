@@ -58,7 +58,7 @@ section "f03_m3_000"{
         Message_MsgDisp("Hikami", "... I see.\nIf you want to ask, don't refrain\nfrom asking me questions.");
         Voice_PlayVoice("F0303000_C00600", #1, "");
         Message_Who(3);
-        Message_MsgDisp("Hikami", "I am glad that I can have a\nconversation about this program.");
+        Message_MsgDisp("Hikami", "I am glad that I have someone to talk\nabout this program.");
         Message_Who(0);
         Message_MsgDisp("主人公", "(... I'll watch it next time.)");
         Parameter_InCh1Param(3, 530, 35);
@@ -127,7 +127,7 @@ section "f03_m3_000"{
         Message_MsgDisp("主人公", "What kind of music do you listen to,\n｛Hikami＊＊｝?");
         Voice_PlayVoice("F0303000_C01400", #1, "");
         Message_Who(3);
-        Message_MsgDisp("Hikami", "I do not usually listen to music.\nI like sounds of nature.");
+        Message_MsgDisp("Hikami", "I do not usually listen to music.\nI prefer the sounds of nature.");
         Message_Who(0);
         Message_MsgDisp("主人公", "The sounds of nature?");
         Character_ChFace(0, 2, 0);
@@ -168,7 +168,7 @@ section "f03_m3_000"{
         Character_ChFace(0, 3, 2);
         Voice_PlayVoice("F0303000_C02000", #1, "");
         Message_Who(3);
-        Message_MsgDisp("Hikami", "That is manmade.\nIt is no match for natural beauty.\nI do not go to planetariums.");
+        Message_MsgDisp("Hikami", "Those are manmade.\nThey are no match for the beauty of nature.\nSo I do not go to planetariums.");
         Message_Who(0);
         Message_MsgDisp("主人公", "Eh, is that so?");
         Message_Who(0);
@@ -247,7 +247,7 @@ section "f03_m3_000"{
         Character_BlinkStart(3, 0, (#1), 1);
         Voice_PlayVoice("F0303000_C03000", #1, "");
         Message_Who(3);
-        Message_MsgDisp("Hikami", "Yes, because there are other things\nI should be thinking about.\nIt is low on my list of priorities.");
+        Message_MsgDisp("Hikami", "Yes, because there are other things\nI should be thinking about.\nGirls are low on my list of priorities.");
         Message_Who(0);
         Message_MsgDisp("主人公", "Is that so...");
         Character_BlinkStart(3, 2, (#1), 1);
@@ -624,7 +624,7 @@ section "f03_m3_000"{
             Character_ChFace(0, 4, 1);
             Voice_PlayVoice("FD_03_130_00000", #1, "");
             Message_Who(3);
-            Message_MsgDisp("Hikami", "Ki! ...\nDo you mean that thing that happened\nin May of first year?");
+            Message_MsgDisp("Hikami", "Ki—! ...\nDo you mean that thing that happened\nin May during our first year?");
             Message_Who(0);
             Message_MsgDisp("主人公", "\"That\"? ... Ah!");
             Voice_PlayVoice("FD_03_130_00100", #1, "");
